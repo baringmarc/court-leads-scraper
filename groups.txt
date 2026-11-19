@@ -1,0 +1,6 @@
+# One public/joined Facebook group URL per line. Lines starting with # are ignored.
+# Tip: run `python main.py find-groups` to get suggestions, join the ones you want, paste them here.
+https://www.facebook.com/groups/24238046319119473/
+https://www.facebook.com/groups/2723933654561525/
+https://www.facebook.com/groups/1584627501725121/
+https://www.facebook.com/groups/865366504095390/
