@@ -4,7 +4,7 @@ Edit freely - everything the scorer looks for lives here.
 """
 
 SPORT_ALIASES = {
-    "pickleball": ["pickleball", "pickle ball", "pickle-ball"],
+    "pickleball": ["pickleball", "pickle ball", "pickle-ball", "pickle"],
     "badminton": ["badminton"],
     "basketball": ["basketball", "basketbol", "bball"],
     "tennis": ["tennis"],
@@ -23,10 +23,9 @@ RENTAL_TERMS = [
     "slots", "slot", "court time", "court available", "available today", "lock in", "game time",
     "promo", "promo rates", "reservation", "reservations", "reserve", "book", "booking", "bookings",
     # Tagalog
-    "paupahan", "upahan", "pa-reserve", "pareserve", "pa-book", "pabook",
+    "pa-reserve", "pareserve", "pa-book", "pabook",
     "mag-reserve", "magreserve", "mag-book", "magbook", "rate", "rates",
     # Cebuano
-    "arkila", "arkilahan", "paarkila", "pa-arkila", "giarkila", "gi-arkila",
     "reserbasyon", "reserba", "pareserba", "pa-reserba", "presyo",
 ]
 
